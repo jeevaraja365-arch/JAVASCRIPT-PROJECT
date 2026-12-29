@@ -5,21 +5,20 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 const textureLoader = new THREE.TextureLoader();
 
 const planetTextures = {
-    Sun: textureLoader.load('images/sun.jpg'),
-    Mercury: textureLoader.load('images/mercury.jpg'),
-    Venus: textureLoader.load('images/venus.jpg'),
-    Earth: textureLoader.load('images/earth.jpg'),
-    Mars: textureLoader.load('images/mars.jpg'),
-    Jupiter: textureLoader.load('images/jupitar.jpg'),
-    Saturn: textureLoader.load('images/saturn.jpg'),
-    Uranus: textureLoader.load('images/uranus.jpg'),
-    Neptune: textureLoader.load('images/neptune.jpg')
+    Sun: textureLoader.load('./sun.jpg'),
+    Mercury: textureLoader.load('./mercury.jpg'),
+    Venus: textureLoader.load('./venus.jpg'),
+    Earth: textureLoader.load('./earth.jpg'),
+    Mars: textureLoader.load('./mars.jpg'),
+    Jupiter: textureLoader.load('./jupitar.jpg'),
+    Saturn: textureLoader.load('./saturn.jpg'),
+    Uranus: textureLoader.load('./uranus.jpg'),
+    Neptune: textureLoader.load('./neptune.jpg')
 };
 
 Object.values(planetTextures).forEach(texture => {
     texture.colorSpace = THREE.SRGBColorSpace;
 });
-
 // SCENE
 const container = document.getElementById('solar3d-container');
 
